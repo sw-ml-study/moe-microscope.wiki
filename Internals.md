@@ -1,0 +1,39 @@
+# Internals
+
+How the repository is built and how to reproduce a run.
+
+```mermaid
+flowchart LR
+  lib[lib: domain, dense, moe, scale, bench, budget, svg, results] --> demos[demos: one lesson each]
+  demos --> previews[assets/previews: annotated SVG diagrams]
+  demos --> fixtures[fixtures: domain, teacher, recordings, scale, benchmark]
+  demos --> results[docs/reference/results.md]
+  scripts[scripts/check: the gate] --> demos
+  serve[mlpl-serve: recordings for the generic host] --> fixtures
+```
+
+- [Architecture](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/overview/architecture.md): the model under the
+  lens, the four sparsities, ownership and layering
+- [Delivery plan](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/overview/plan.md): every saga and step, the two
+  scales, the visual and measurement contract
+- [Saga queue](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/overview/sagas.md): what is done, active, planned
+- [Implementation index](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/implementation/README.md)
+- [Host handoff](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/implementation/host-handoff.md): the
+  demo-extensions work order for the recordings
+- [Cross-repo handoffs](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/implementation/cross-repo-handoffs.md)
+- [Teacher fixture schema](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/implementation/teacher-fixture.md)
+- [Development rules](https://github.com/sw-ml-study/moe-microscope/blob/main/AGENTS.md): the agentrail protocol and project
+  rules
+
+## Reproducing
+
+```sh
+just check      # the whole gate: structure, links, style, tests, every demo, recordings
+just dense      # one lesson (also: moe, moe2, dispatch, delta, scale, teacher, budget, benchmark)
+```
+
+Each lesson has a check mode used by the gate and a write mode that
+regenerates its diagrams and results row. Timings never appear in
+diagrams, so regenerated SVGs are byte-stable.
+
+Language-level findings met along the way: [[Reference]].
