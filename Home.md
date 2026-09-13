@@ -35,9 +35,9 @@ flowchart LR
 ## Status
 
 Sagas 1 to 3 are complete (foundation, MoE from scratch, resource budget
-and documentation). Next is the campus docent: a tiny MoE that trains and
-retrains in the browser and directs visitors of the Software Wrighter
-research campus site. Then recurrence, Engram, distillation, quantization,
+and documentation). Next is the campus docent: a tiny MoE trained in batch
+and run in the browser to direct visitors of the Software Wrighter research
+campus site. Then recurrence, Engram, distillation, quantization,
 expert caching, heterogeneous execution, the interactive host, the
 configuration frontier, the CUDA move, and the final findings report, in
 that order. The live queue is
