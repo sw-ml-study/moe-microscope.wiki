@@ -1,9 +1,14 @@
 # MoE Microscope
 
 A tiny mixture-of-experts language model with an Engram memory table, built
-from scratch in sw-MLPL, that you can see all of. Every step, data
+from scratch in [sw-MLPL](https://github.com/sw-ml-study/sw-mlpl), that you can see all of. Every step, data
 structure, and transformation has an annotated diagram; every lesson is
 measured for memory, speed, and quality.
+
+Live demo: <https://sw-ml-study.github.io/moe-microscope/>, the pinned
+recordings stepped frame by frame (a playback; no sw-MLPL code runs in the
+browser). Blog post:
+<https://blog.softwarewrighter.com/2026/09/13/saw-building-a-tiny-mixture-of-experts/>.
 
 This wiki is a navigation layer. The repository documents are canonical:
 [docs/README.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/README.md) is the landing page and
