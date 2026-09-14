@@ -40,10 +40,12 @@ flowchart LR
 ## Status
 
 Sagas 1 to 3 are complete (foundation, MoE from scratch, resource budget
-and documentation). Next is the campus docent: a tiny MoE trained in batch
-and run in the browser to direct visitors of the Software Wrighter research
-campus site. Then recurrence, Engram, distillation, quantization,
-expert caching, heterogeneous execution, the interactive host, the
-configuration frontier, the CUDA move, and the final findings report, in
-that order. The live queue is
-[docs/overview/sagas.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/overview/sagas.md).
+and documentation). Saga 4, the campus docent, is under way: the campus
+catalog snapshot and corpus (CD00), the first trained docent (CD01, a
+dense classifier trained in batch), and the live demo page are done; the
+matcher baseline, word vectors, the routed docent, export, browser
+inference, and the campus handoff follow. The docent joins the campus site
+only if it measurably beats a deterministic matcher. Then recurrence,
+Engram, distillation, quantization, expert caching, heterogeneous
+execution, the interactive host, the configuration frontier, the CUDA move,
+and the final findings report.

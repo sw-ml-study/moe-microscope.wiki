@@ -31,7 +31,9 @@ flowchart LR
 | 9 | [TE01 in-repo teacher](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/TE01.md) | Is there a usable source of soft targets? |
 | 10 | [RB01 resource budget](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/RB01.md) | How big is MicroMoE? |
 | 11 | [GB01 generation benchmark](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/GB01.md) | How fast is it? |
-| 12 | [Recordings and host handoff](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/recordings.md) | What does the generic host render? |
+| 12 | [Recordings and host handoff](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/recordings.md) | What does the generic host render, and what does the live demo play back? |
+| 13 | [CD00 campus snapshot A](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/CD00.md) | What does the campus docent see, and is its corpus honest? |
+| 14 | [CD01 docent dense classifier](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/CD01.md) | How well does a flat classifier predict intent and destination, and where does it fail? |
 
 Index with planned experiments:
 [docs/experiments/README.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/README.md). Machine-readable

@@ -24,6 +24,11 @@ flowchart LR
 - [Teacher fixture schema](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/implementation/teacher-fixture.md)
 - [Development rules](https://github.com/sw-ml-study/moe-microscope/blob/main/AGENTS.md): the agentrail protocol and project
   rules
+- [sw-MLPL](https://github.com/sw-ml-study/sw-mlpl): the language and runtime
+  every lesson is written in; the adjacent checkout builds the binary the
+  gate uses
+- Live demo: `learn/` is a static playback page published by the Pages
+  workflow from `scripts/build-site`; `just serve-learn` serves it locally
 
 ## Reproducing
 

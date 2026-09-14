@@ -35,4 +35,7 @@ holds the four-sparsities table and the parts list. Background on how
 experts specialize, how routing decides, and how Engram is sized:
 [docs/research/moe-engram-discussion.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/research/moe-engram-discussion.md).
 
+The campus docent, a second training area whose domain is the live campus
+site, is documented in [[Experiments]] (CD00 onward) and in the plan.
+
 Numbers behind each page: [[Results]]. The runs themselves: [[Experiments]].

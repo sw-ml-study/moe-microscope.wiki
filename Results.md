@@ -33,6 +33,11 @@ flowchart LR
 - [Generation benchmark](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/reference/generation-benchmark.md):
   time to first token, throughput, tail latency
 - [Full results table](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/reference/results.md): one row per run
+- [Docent results table](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/reference/docent-results.md): the campus
+  docent runs, with the held-out paraphrase columns where value over the
+  deterministic matcher is measured
+- [Live demo verification](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/live-demo.md): what was checked
+  on the published page after each deploy
 
 ## Headline sizes
 

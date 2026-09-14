@@ -21,6 +21,6 @@ Lookup pages.
 
 ## Sibling repositories
 
-sw-MLPL (the language and runtime) and demo-extensions (the generic
+[sw-MLPL](https://github.com/sw-ml-study/sw-mlpl) (the language and runtime) and demo-extensions (the generic
 Rust/Yew host) are read-only from this project; requests to them go
 through the handoff documents listed on [[Internals]].
