@@ -47,7 +47,7 @@ seven-row ablation matrix of all three sparsities). Saga 4, the campus
 docent, is paused after its first five steps (snapshot, dense docent,
 live demo page, matcher baseline, word vectors): the docent does not yet
 beat a deterministic matcher on paraphrases and joins the campus site only
-when it does. Next: the routed docent, an animated data-flow landscape,
-distillation, quantization, expert caching, heterogeneous execution, the
+when it does. Next: an animated data-flow landscape played from the pinned
+recordings, then the routed docent, distillation, quantization, expert caching, heterogeneous execution, the
 interactive host, the configuration frontier, the CUDA move, and the final
 findings report.
