@@ -33,6 +33,13 @@ flowchart TB
 - Data moves the held-out columns; more epochs at the same data do not.
 - Sparse dispatch is exact and does a quarter of the expert work, and is
   still slower in the interpreter.
+- Reusing one block three times buys quality per parameter (validation
+  loss 3.42 at the mixture's 7,096 parameters), and the router re-decides
+  at every recurrence; it is not a converging reasoning loop.
+- An Engram table written from scratch equals the sw-MLPL builtin to the
+  bit; at 90 training windows it memorizes instead of generalizing, alone
+  and composed with routing and recurrence.
+- A trained docent does not yet beat keyword matching on paraphrases.
 
 Each claim, with its evidence and limitation, is in
 [docs/results/current-findings.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/current-findings.md).

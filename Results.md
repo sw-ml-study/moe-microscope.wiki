@@ -12,6 +12,9 @@ Concise answers first; the evidence is one link deeper.
 | Does sparse dispatch save work? | Yes: 13,440 to 3,360 expert row evaluations, outputs exactly equal |
 | Is sparse dispatch faster yet? | No: dispatch bookkeeping outweighs the tiny matmuls skipped |
 | Are cheap experts worth it? | Sixteen rank-4 deltas cost half of four full experts and give the best validation losses so far |
+| Can compute replace parameters? | Partly: the mixture block applied three times reaches the lowest 120-example validation loss (3.42) and 38 to 46 percent of tokens change expert between recurrences; not a converging loop |
+| Does external memory help? | Not at 90 windows: every table size lowers training loss and raises validation loss (3.93 to 4.67 against 3.79); the from-scratch form equals the builtin exactly |
+| Do memory and compute sparsity complement each other? | Not at 90 windows: routing plus the table gives 4.60, with recurrence 4.76 at training loss 0.006, the worst held-out row of the seven-row ablation |
 
 ```mermaid
 flowchart LR
@@ -23,7 +26,7 @@ flowchart LR
 
 ## Pages
 
-- [Current findings](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/current-findings.md): seven claims,
+- [Current findings](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/current-findings.md): ten claims,
   each as evidence, interpretation, and limitation
 - [Resource economics](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/resource-economics.md): sizes,
   expert cost, stored versus active, quantization projections, residency,
@@ -47,5 +50,8 @@ flowchart LR
 | MX01 top-1 of 4 | 7,096 | 3,064 | 3.76 |
 | MX02 top-2 of 4 | 7,096 | 4,136 | 3.92 |
 | LD01 shared plus 16 deltas | 6,132 | 3,396 | 3.46 |
+| RM01 recurrent MoE R=3 | 7,096 | 7,392 | 3.42 |
+| EG01 dense plus Engram 256 | 8,708 | 3,812 | 4.67 |
+| RE01 recurrent MoE plus Engram | 11,992 | 9,840 | 4.76 |
 
 See [[Experiments]] for the runs and [[Learn]] for the mechanisms.

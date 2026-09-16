@@ -16,6 +16,12 @@ flowchart LR
   DN01 --> TE01[TE01 teacher]
   LD01 --> RB01[RB01 budget]
   RB01 --> GB01[GB01 benchmark]
+  DN01 --> RC01[RC01 recurrent block]
+  RC01 --> RM01[RM01 recurrent MoE]
+  MX01 --> RM01
+  DN01 --> EG01[EG01 Engram]
+  RM01 --> RE01[RE01 all three sparsities]
+  EG01 --> RE01
 ```
 
 | Order | Report | Question |
@@ -34,6 +40,12 @@ flowchart LR
 | 12 | [Recordings and host handoff](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/recordings.md) | What does the generic host render, and what does the live demo play back? |
 | 13 | [CD00 campus snapshot A](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/CD00.md) | What does the campus docent see, and is its corpus honest? |
 | 14 | [CD01 docent dense classifier](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/CD01.md) | How well does a flat classifier predict intent and destination, and where does it fail? |
+| 15 | [MB01 matcher baseline](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/MB01.md) | What does deterministic matching already achieve, and by how much must a docent beat it? |
+| 16 | [CD01b docent word vectors](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/CD01b.md) | Do word vectors from the campus's own text give the docent meaning its hashed features lack? |
+| 17 | [RC01 recurrent block](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/RC01.md) | Does applying one block several times replace parameters? |
+| 18 | [RM01 recurrent mixture](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/RM01.md) | Does expert selection change over reasoning time, and do experts specialize by recurrence? |
+| 19 | [EG01 Engram from scratch](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/EG01.md) | Does external memory improve loss and tasks, at what table size, and is the hand-written form the builtin's function? |
+| 20 | [RE01 recurrent mixture plus Engram](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/RE01.md) | Do memory sparsity and compute sparsity complement each other? |
 
 Index with planned experiments:
 [docs/experiments/README.md](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/experiments/README.md). Machine-readable

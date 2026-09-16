@@ -40,12 +40,14 @@ flowchart LR
 ## Status
 
 Sagas 1 to 3 are complete (foundation, MoE from scratch, resource budget
-and documentation). Saga 4, the campus docent, is under way: the campus
-catalog snapshot and corpus (CD00), the first trained docent (CD01, a
-dense classifier trained in batch), and the live demo page are done; the
-matcher baseline, word vectors, the routed docent, export, browser
-inference, and the campus handoff follow. The docent joins the campus site
-only if it measurably beats a deterministic matcher. Then recurrence,
-Engram, distillation, quantization, expert caching, heterogeneous
-execution, the interactive host, the configuration frontier, the CUDA move,
-and the final findings report.
+and documentation), and so is Saga 5 (recurrence and Engram: one block
+reused with deep supervision, routing over reasoning time, the Engram
+table from scratch with exact parity against the sw-MLPL builtin, and the
+seven-row ablation matrix of all three sparsities). Saga 4, the campus
+docent, is paused after its first five steps (snapshot, dense docent,
+live demo page, matcher baseline, word vectors): the docent does not yet
+beat a deterministic matcher on paraphrases and joins the campus site only
+when it does. Next: the routed docent, an animated data-flow landscape,
+distillation, quantization, expert caching, heterogeneous execution, the
+interactive host, the configuration frontier, the CUDA move, and the final
+findings report.

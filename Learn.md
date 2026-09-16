@@ -23,8 +23,8 @@ flowchart LR
 | 2 | Can we store more than we execute, and what does the second expert cost? | [Routing and top-k](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/routing.md) | measured |
 | 3 | Can conditional compute avoid the unused work? | [Sparse dispatch](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/sparse-dispatch.md) | measured |
 | 4 | How many experts can we afford? | [Low-rank delta experts](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/delta-experts.md) | measured |
-| 5 | Can compute replace parameters? | [Recurrence](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/recurrence.md) | planned |
-| 6 | Can lookup memory replace learned memorization? | [Engram](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/engram.md) | planned |
+| 5 | Can compute replace parameters? | [Recurrence](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/recurrence.md) | measured (RC01, RM01, RE01) |
+| 6 | Can lookup memory replace learned memorization? | [Engram](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/engram.md) | measured (EG01, RE01) |
 | 7 | Can a teacher improve a tiny student? | [Distillation](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/distillation.md) | fixture exists |
 | 8 | How many experts fit in the same storage? | [Quantization](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/quantization.md) | projected |
 | 9 | Does the whole model need to be resident? | [Expert cache](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/concepts/expert-cache.md) | estimated |

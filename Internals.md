@@ -4,7 +4,7 @@ How the repository is built and how to reproduce a run.
 
 ```mermaid
 flowchart LR
-  lib[lib: domain, dense, moe, scale, bench, budget, svg, results] --> demos[demos: one lesson each]
+  lib[lib: domain, dense, moe, recur, engram, scale, bench, budget, svg, results] --> demos[demos: one lesson each]
   demos --> previews[assets/previews: annotated SVG diagrams]
   demos --> fixtures[fixtures: domain, teacher, recordings, scale, benchmark]
   demos --> results[docs/reference/results.md]
@@ -34,11 +34,13 @@ flowchart LR
 
 ```sh
 just check      # the whole gate: structure, links, style, tests, every demo, recordings
-just dense      # one lesson (also: moe, moe2, dispatch, delta, scale, teacher, budget, benchmark)
+just dense      # one lesson (also: moe, moe2, dispatch, delta, scale, teacher, budget, benchmark, recur, rm, engram, re)
 ```
 
 Each lesson has a check mode used by the gate and a write mode that
-regenerates its diagrams and results row. Timings never appear in
+regenerates its diagrams and results row. Lessons with several variants
+run one training per interpreter process (finding F22) and compose any
+shared diagram from committed metrics. Timings never appear in
 diagrams, so regenerated SVGs are byte-stable.
 
 Language-level findings met along the way: [[Reference]].
