@@ -48,6 +48,8 @@ docent, is paused after its first five steps (snapshot, dense docent,
 live demo page, matcher baseline, word vectors): the docent does not yet
 beat a deterministic matcher on paraphrases and joins the campus site only
 when it does. Next: an animated data-flow landscape played from the pinned
-recordings, then the routed docent, distillation, quantization, expert caching, heterogeneous execution, the
+recordings, then a Mamba-style state-space block and the tiny hybrid,
+distillation, the state-memory-experts composition, multi-token
+prediction, the routed docent, quantization, expert caching, heterogeneous execution, the
 interactive host, the configuration frontier, the CUDA move, and the final
 findings report.
