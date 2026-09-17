@@ -42,7 +42,8 @@ flowchart LR
   docent runs, with the held-out paraphrase columns where value over the
   deterministic matcher is measured
 - [Live demo verification](https://github.com/sw-ml-study/moe-microscope/blob/main/docs/results/live-demo.md): what was checked
-  on the published page after each deploy
+  on the published pages (frame by frame, and the panned animation at
+  https://sw-ml-study.github.io/moe-microscope/landscape.html) after each deploy
 
 ## Headline sizes
 

@@ -38,4 +38,8 @@ experts specialize, how routing decides, and how Engram is sized:
 The campus docent, a second training area whose domain is the live campus
 site, is documented in [[Experiments]] (CD00 onward) and in the plan.
 
+Watch the data move through every mechanism on the
+[panned animation](https://sw-ml-study.github.io/moe-microscope/landscape.html),
+scene by scene from the pinned recordings.
+
 Numbers behind each page: [[Results]]. The runs themselves: [[Experiments]].

@@ -6,8 +6,10 @@ structure, and transformation has an annotated diagram; every lesson is
 measured for memory, speed, and quality.
 
 Live demo: <https://sw-ml-study.github.io/moe-microscope/>, the pinned
-recordings stepped frame by frame (a playback; no sw-MLPL code runs in the
-browser). Blog post:
+recordings stepped frame by frame, and the panned animation
+<https://sw-ml-study.github.io/moe-microscope/landscape.html>, the same
+recordings as data moving across one wide scene (both playbacks; no
+sw-MLPL code runs in the browser). Blog post:
 <https://blog.softwarewrighter.com/2026/09/13/saw-building-a-tiny-mixture-of-experts/>.
 
 This wiki is a navigation layer. The repository documents are canonical:

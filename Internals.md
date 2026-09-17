@@ -27,8 +27,11 @@ flowchart LR
 - [sw-MLPL](https://github.com/sw-ml-study/sw-mlpl): the language and runtime
   every lesson is written in; the adjacent checkout builds the binary the
   gate uses
-- Live demo: `learn/` is a static playback page published by the Pages
-  workflow from `scripts/build-site`; `just serve-learn` serves it locally
+- Live demo: `learn/` holds two static playback pages (frame by frame, and
+  the panned landscape driven by `fixtures/landscape/scenes-v0.json`)
+  published by the Pages workflow from `scripts/build-site`;
+  `just serve-learn` serves them locally; `scripts/check-landscape` checks
+  every scene against its fixtures
 
 ## Reproducing
 
